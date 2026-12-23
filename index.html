@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arduino Practice | Кирьянов Дмитрий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="snow"></canvas>
+
+    <header class="header">
+        <a href="#home" class="logo">ARDUINO<span>_PRACTICE</span></a>
+
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#works">Мои работы</a>
+            <a href="#about">О проекте</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="subtitle">УЧЕБНАЯ ПРАКТИКА · 2026</div>
+
+            <h1>
+                Программирование<br>
+                <span>микроконтроллеров</span>
+            </h1>
+
+            <p>
+                Практические работы на базе Arduino Uno
+                и моделирование электронных схем
+                в Tinkercad Circuits.
+            </p>
+
+            <div class="student-info">
+                <div>
+                    <small>ВЫПОЛНИЛ</small>
+                    <strong>Кирьянов Дмитрий</strong>
+                </div>
+
+                <div>
+                    <small>ГРУППА</small>
+                    <strong>RPO253</strong>
+                </div>
+            </div>
+
+            <a href="#works" class="button">Смотреть работы ↓</a>
+        </div>
+
+        <div class="chip">
+            <span>ARDUINO</span>
+            <div class="chip-light"></div>
+        </div>
+    </section>
+
+    <section class="works" id="works">
+        <div class="section-title">
+            <span>МОИ ПРОЕКТЫ</span>
+            <h2>Практические <b>работы</b></h2>
+            <p>Четыре выполненные работы по программированию микроконтроллеров.</p>
+        </div>
+
+        <article class="work-card">
+            <div class="number">01</div>
+            <div class="work-info">
+                <span class="tag">ARDUINO UNO · LED</span>
+                <h3>Регулирование яркости светодиода</h3>
+                <p>
+                    Изменение яркости светодиода с помощью двух кнопок.
+                    Первая кнопка увеличивает яркость, вторая уменьшает.
+                </p>
+                <div class="components">
+                    <span>Arduino Uno</span>
+                    <span>Кнопки</span>
+                    <span>Светодиод</span>
+                </div>
+
+                <div class="screens">
+                    <figure>
+                        <img src="images/pr1-tinkercad.png" alt="Моя работа 1 в Tinkercad">
+                        <figcaption>Рисунок 1 — Моделирование в Tinkercad Circuits</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/pr1-scheme.png" alt="Контактная схема работы 1">
+                        <figcaption>Рисунок 2 — Контактная схема подключения</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <article class="work-card">
+            <div class="number">02</div>
+            <div class="work-info">
+                <span class="tag">BINARY FIGHT · KEYPAD 4×4</span>
+                <h3>Игра Binary Fight</h3>
+                <p>
+                    Игра на перевод чисел из двоичной системы
+                    счисления в десятичную с помощью матричной клавиатуры.
+                </p>
+                <div class="components">
+                    <span>Клавиатура 4×4</span>
+                    <span>LCD 16×2</span>
+                    <span>Светодиоды</span>
+                    <span>Пьезодинамик</span>
+                </div>
+
+                <div class="screens">
+                    <figure>
+                        <img src="images/pr2-tinkercad.png" alt="Моя работа 2 в Tinkercad">
+                        <figcaption>Рисунок 3 — Моделирование игры Binary Fight в Tinkercad</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/pr2-scheme.png" alt="Контактная схема работы 2">
+                        <figcaption>Рисунок 4 — Контактная схема подключения</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <article class="work-card">
+            <div class="number">03</div>
+            <div class="work-info">
+                <span class="tag">HC-SR04 · SENSOR</span>
+                <h3>Парковочный радар</h3>
+                <p>
+                    Измерение расстояния до препятствия с помощью
+                    ультразвукового датчика HC-SR04.
+                </p>
+                <div class="components">
+                    <span>Arduino Uno</span>
+                    <span>HC-SR04</span>
+                    <span>LCD-дисплей</span>
+                    <span>RGB-светодиод</span>
+                </div>
+
+                <div class="screens">
+                    <figure>
+                        <img src="images/pr3-tinkercad.png" alt="Моя работа 3 в Tinkercad">
+                        <figcaption>Рисунок 5 — Монтажная схема парковочного радара в Tinkercad</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/pr3-scheme.png" alt="Контактная схема работы 3">
+                        <figcaption>Рисунок 6 — Контактная схема подключения</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <article class="work-card">
+            <div class="number">04</div>
+            <div class="work-info">
+                <span class="tag">KEYPAD · LCD · BUZZER</span>
+                <h3>Работа с кнопками и электронными компонентами</h3>
+                <p>
+                    Подключение и программирование электронных компонентов
+                    с использованием клавиатуры, дисплея и пьезодинамика.
+                </p>
+                <div class="components">
+                    <span>Arduino Uno</span>
+                    <span>Клавиатура</span>
+                    <span>LCD-дисплей</span>
+                    <span>Пьезодинамик</span>
+                </div>
+
+                <div class="screens">
+                    <figure>
+                        <img src="images/pr4-tinkercad.png" alt="Моя работа 4 в Tinkercad">
+                        <figcaption>Рисунок 7 — Моделирование схемы в Tinkercad Circuits</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/pr4-scheme.png" alt="Контактная схема работы 4">
+                        <figcaption>Рисунок 8 — Контактная схема подключения</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <section class="about" id="about">
+        <span>О ПРАКТИКЕ</span>
+        <h2>От схемы к <b>работающему проекту</b></h2>
+        <p>
+            В ходе учебной практики были изучены основы работы с Arduino Uno,
+            подключение электронных компонентов, создание программ
+            и моделирование электронных схем в Tinkercad Circuits.
+        </p>
+
+        <div class="stats">
+            <div><strong>04</strong><small>ПРАКТИЧЕСКИЕ РАБОТЫ</small></div>
+            <div><strong>UNO</strong><small>ПЛАТФОРМА ARDUINO</small></div>
+            <div><strong>2026</strong><small>УЧЕБНЫЙ ГОД</small></div>
+        </div>
+    </section>
+
+    <footer>
+        <span>ARDUINO_PRACTICE</span>
+        <span>Кирьянов Дмитрий · RPO253</span>
+        <span>2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
